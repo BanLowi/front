@@ -6,8 +6,8 @@ export default function Header() {
         <>
             <header>
                 <nav>
-                    <NavLink path="/" >Task List</NavLink>
-                    <NavLink path="/add">Add Task</NavLink>
+                    <NavLink to="/" className="btn">Task List</NavLink>
+                    <NavLink to="/add" className="btn">Add Task</NavLink>
                 </nav>
 
             </header>
